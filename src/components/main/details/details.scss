@@ -1,0 +1,13 @@
+details summary {
+    list-style: none;
+    border-bottom: 1px solid #000;
+    border-top: 1px solid #000;
+}
+
+.indicaterArrow {
+    transition: transform 0.3s ease;
+}
+
+details[open] .indicaterArrow {
+    transform: rotate(90deg);
+}

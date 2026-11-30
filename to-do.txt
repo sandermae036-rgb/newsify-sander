@@ -1,0 +1,34 @@
+to include --------------------------------------
+nyheds applikationen fra new york times
+
+mobil!
+
+i et kategorizeret nyheds overblik
+
+klik på nyhed og blive taget derhen (link til den aktuelle hjemmeside (ikke fetche fra))
+
+gem nyhed artikler (swipe fra før)
+
+unpin for at slætte gemt
+
+i settings kan 
+
+lys og mørk togle
+
+
+
+to do ------------------------------------------
+indføre tanstak til fecths
+fetch data fra new york times
+
+indføre dem til en swipe stil (link til original hjemme side)
+
+swiper funkiton på vær nyhed.
+
+save / unsave på vær funktionen
+
+
+
+
+
+done -----------------------------------------
