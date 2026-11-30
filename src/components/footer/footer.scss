@@ -1,0 +1,21 @@
+footer {
+    display: flex;
+    justify-content: space-around;
+    padding: 0.7rem 0.3rem;
+    position: fixed;
+    width: 393px;
+    z-index: 1;
+    background-color: #fff;
+
+    div {
+        text-align: center;
+
+        svg {
+            font-size: 1rem;
+        }
+
+        h2 {
+            font-size: 1rem;
+        }
+    }
+}

@@ -1,8 +1,9 @@
 import './App.css'
-import ParentMain from './components/main/parentMain'
+import ParentMain from './components/home/main/parentMain'
 import Header from './components/header/Header'
 import './base.scss'
 import './website.scss'
+import Footer from './components/footer/footer'
 
 function App() {
   return (
@@ -11,6 +12,8 @@ function App() {
       <Header />
 
       <ParentMain />
+
+      <Footer />
     </>
   )
 }

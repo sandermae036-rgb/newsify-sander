@@ -1,5 +1,5 @@
-import React from 'react'
 import newsifyLogo from '../../assets/newsifyLogo.svg'
+import '../header/header.scss'
 
 export default function Header() {
     return (

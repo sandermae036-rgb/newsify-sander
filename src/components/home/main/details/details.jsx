@@ -2,6 +2,7 @@ import { IoIosArrowForward } from 'react-icons/io';
 import '../details/details.scss'
 import Fetch from './fetch.jsx'
 import { useState } from 'react';
+import newsifyLogo from '../../../../assets/newsifyLogo.svg'
 
 export default function Details({ topic, index }) {
     const [thisFetch, setThisFecth] = useState(null)
@@ -20,7 +21,14 @@ export default function Details({ topic, index }) {
 
             {/* displaying the details for this topic */}
             <details className={topic} onToggle={handleToggle}>
-                <summary>{topic} <IoIosArrowForward className='indicaterArrow' /></summary>
+                <summary>
+                    <figure>
+                        <img src={newsifyLogo} alt="newsify" />
+                        <p>{topic}</p>
+                    </figure>
+
+                    <IoIosArrowForward className='indicaterArrow' />
+                </summary>
                 <div className="detail--content"></div>
             </details>
         </>

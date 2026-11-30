@@ -1,0 +1,30 @@
+details summary {
+    list-style: none;
+    border-bottom: 1px solid #000;
+    border-top: 1px solid #000;
+    display: flex;
+    justify-content: space-between;
+
+    figure {
+        display: flex;
+
+        img {
+            padding: 0.8rem;
+        }
+
+        p {
+            padding-bottom: 0;
+            margin: 0.8rem;
+        }
+    }
+
+    .indicaterArrow {
+        transition: transform 0.3s ease;
+        margin: 1rem;
+    }
+}
+
+
+details[open] .indicaterArrow {
+    transform: rotate(90deg);
+}

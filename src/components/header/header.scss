@@ -1,0 +1,17 @@
+header {
+    display: flex;
+    justify-content: center;
+    padding: 1rem 0;
+    gap: 5%;
+
+    h1 {
+        padding-bottom: 0;
+
+    }
+
+    figure {
+        img {
+            width: 1.5rem;
+        }
+    }
+}
