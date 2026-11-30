@@ -11,7 +11,7 @@ export default function ParentMain() {
 
                 {topics.map((topic, index) => {
                     return (
-                        <Details topic={topic} index={index} />
+                        <Details topic={topic} index={index} key={index} />
                     )
                 })}
 

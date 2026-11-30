@@ -1,17 +1,25 @@
 import { IoIosArrowForward } from 'react-icons/io';
 import '../details/details.scss'
 import Fetch from './fetch.jsx'
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import newsifyLogo from '../../../../assets/newsifyLogo.svg'
+import Swiper from './swiper.jsx';
 
 export default function Details({ topic, index }) {
     const [thisFetch, setThisFecth] = useState(null)
+
+    useEffect(() => {
+        if (thisFetch !== null) {
+            console.log(thisFetch.response.docs)
+        }
+    }, [thisFetch])
+
+
 
 
     function handleToggle(event) {
         const element = event.target
         const openheight = element.scrollHeight
-        console.log(openheight);
     }
 
     return (
@@ -20,7 +28,7 @@ export default function Details({ topic, index }) {
             < Fetch setThisFecth={setThisFecth} topic={topic} />
 
             {/* displaying the details for this topic */}
-            <details className={topic} onToggle={handleToggle}>
+            <details className={topic} onToggle={handleToggle} key={index}>
                 <summary>
                     <figure>
                         <img src={newsifyLogo} alt="newsify" />
@@ -29,7 +37,13 @@ export default function Details({ topic, index }) {
 
                     <IoIosArrowForward className='indicaterArrow' />
                 </summary>
-                <div className="detail--content"></div>
+                <div className="detail--content">
+                    {thisFetch && thisFetch.response.docs.map((data, index) => {
+                        return (
+                            <Swiper />
+                        )
+                    })}
+                </div>
             </details>
         </>
     )

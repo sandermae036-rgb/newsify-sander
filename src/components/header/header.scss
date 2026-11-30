@@ -3,6 +3,10 @@ header {
     justify-content: center;
     padding: 1rem 0;
     gap: 5%;
+    position: fixed;
+    width: 100%;
+    max-width: 393px;
+    background-color: #fff;
 
     h1 {
         padding-bottom: 0;
