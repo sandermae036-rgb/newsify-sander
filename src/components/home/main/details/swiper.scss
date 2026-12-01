@@ -1,0 +1,90 @@
+// main .detail--content .swiper {
+//     display: flex;
+
+//     .swiperIllustration {
+//         width: 20vw;
+//         padding: 1rem 1.5rem;
+
+//         img {
+//             width: 100%;
+//             border-radius: 0.5rem;
+//         }
+//     }
+
+//     .swipperContent {
+//         padding-top: 1rem;
+//         min-width: 200px;
+//         width: 100%;
+
+//         h3 {
+//             font-size: 1rem;
+//         }
+
+//         p {
+//             font-size: 0.7rem;
+//         }
+//     }
+
+//     .save {}
+// }
+
+
+
+// swiper
+// .SwiperWrapper {}
+
+.swiper:hover {
+    cursor: pointer;
+}
+
+.swiper {
+
+    background-color: #fff;
+    border-bottom: 1px solid #000;
+    border-top: 1px solid #000;
+    width: 125%;
+    display: flex;
+    transition: transform 1s ease;
+
+    .swiperIllustration {
+
+        width: 20%;
+        margin: 3%;
+        overflow: hidden;
+
+
+        img {
+            border-radius: 0.5rem;
+            height: 100%;
+            border: 1px solid #000;
+        }
+    }
+
+    .swipperContent {
+        padding: 3%;
+        width: 80%;
+
+        h3 {
+            font-size: 50%;
+        }
+
+        p {
+            padding-top: 5%;
+            font-size: 50%;
+        }
+    }
+
+}
+
+.save {
+    min-width: 20%;
+    border: 1px solid #000;
+    display: flex;
+    justify-content: center;
+
+    svg {
+        align-self: center;
+        width: 5rem;
+        height: 5rem;
+    }
+}

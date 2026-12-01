@@ -5,12 +5,14 @@ import { HiOutlineCog } from 'react-icons/hi'
 import './footer.scss'
 
 export default function Footer() {
+
     return (
         <footer>
-            <FooterLink linkTo={"Home"} icon={<TfiHome />} />
-            <FooterLink linkTo={"Archive"} icon={<CiBookmark />} />
-            <FooterLink linkTo={"Popular"} icon={<CiStar />} />
-            <FooterLink linkTo={"Settings"} icon={<HiOutlineCog />} />
+
+            <FooterLink linkTo={"Home"} to="/" icon={<TfiHome />} />
+            <FooterLink linkTo={"Archive"} to="/archive" icon={<CiBookmark />} />
+            <FooterLink linkTo={"Popular"} to="/popular" icon={<CiStar />} />
+            <FooterLink linkTo={"Settings"} to="/settings" icon={<HiOutlineCog />} />
         </footer>
     )
 }

@@ -16,7 +16,6 @@ export default function Details({ topic, index }) {
 
 
 
-
     function handleToggle(event) {
         const element = event.target
         const openheight = element.scrollHeight
@@ -38,11 +37,13 @@ export default function Details({ topic, index }) {
                     <IoIosArrowForward className='indicaterArrow' />
                 </summary>
                 <div className="detail--content">
-                    {thisFetch && thisFetch.response.docs.map((data, index) => {
-                        return (
-                            <Swiper />
-                        )
-                    })}
+                    <ul>
+                        {thisFetch && thisFetch.response.docs.map((data, index) => {
+                            return (
+                                <Swiper key={index} data={data} />
+                            )
+                        })}
+                    </ul>
                 </div>
             </details>
         </>
