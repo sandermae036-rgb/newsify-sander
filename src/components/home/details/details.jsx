@@ -1,9 +1,9 @@
 import { IoIosArrowForward } from 'react-icons/io';
-import '../details/details.scss'
-import Fetch from './fetch.jsx'
+import './details.scss'
 import { useEffect, useState } from 'react';
-import newsifyLogo from '../../../../assets/newsifyLogo.svg'
+import newsifyLogo from '../../../assets/newsifyLogo.svg'
 import Swiper from './swiper.jsx';
+import Fetch from '../../../fetch.jsx';
 
 export default function Details({ topic, index }) {
     const [thisFetch, setThisFecth] = useState(null)
@@ -14,8 +14,6 @@ export default function Details({ topic, index }) {
         }
     }, [thisFetch])
 
-
-
     function handleToggle(event) {
         const element = event.target
         const openheight = element.scrollHeight
@@ -24,7 +22,7 @@ export default function Details({ topic, index }) {
     return (
         <>
             {/* fetching this topic */}
-            < Fetch setThisFecth={setThisFecth} topic={topic} />
+            <Fetch setThisFecth={setThisFecth} topic={topic} />
 
             {/* displaying the details for this topic */}
             <details className={topic} onToggle={handleToggle} key={index}>

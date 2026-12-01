@@ -12,13 +12,9 @@ export default function Fetch({ setThisFecth, topic }) {
         queryFn: newsFetch,
     });
 
-
-
     useEffect(() => {
         if (newsData) setThisFecth(newsData)
     }, [newsData, setThisFecth])
-
-
 
     async function newsFetch() {
         const response = await fetch(API + APIQuery + topic + API_key)

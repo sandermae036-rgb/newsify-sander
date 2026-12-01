@@ -1,0 +1,25 @@
+main {
+    h2 {
+        text-align: center;
+        color: #4D861F;
+        font-size: 3rem;
+        padding-bottom: 1rem;
+    }
+
+    p {
+        text-align: center;
+        font-size: 1.5rem;
+        padding: 1rem;
+    }
+
+    .settingContent {
+        &__preference {
+            display: flex;
+            justify-content: space-between;
+
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 1rem;
+        }
+    }
+}

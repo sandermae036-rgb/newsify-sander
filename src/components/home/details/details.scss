@@ -15,7 +15,6 @@ details summary {
 
         p {
             padding-bottom: 0;
-            margin: 0.8rem;
         }
     }
 
@@ -28,4 +27,10 @@ details summary {
 
 details[open] .indicaterArrow {
     transform: rotate(90deg);
+}
+
+.TurnedOff {
+    padding: 1rem;
+    font-size: 0.7rem;
+    color: #00000072;
 }
