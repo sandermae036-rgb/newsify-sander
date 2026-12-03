@@ -1,13 +1,13 @@
 import './swiper.scss'
 import { CiBookmark } from 'react-icons/ci'
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 
-export default function Swiper({ data }) {
+export default function Swiper({ data, /*setArchived, topic, archived*/ }) {
 
 
     const [startXValue, setStartXValue] = useState(null)
     const [endXValue, setEndXValue] = useState(null)
-    const [button, setButton] = useState(() => localStorage.getItem("buttonState") === "true")
+    // const [button, setButton] = useState(() => localStorage.getItem("buttonState") === "true")
 
     const target = useRef(null)
     const save = useRef(null)
@@ -55,17 +55,21 @@ export default function Swiper({ data }) {
 
 
 
-    function handleBookMark() {
-        if (button === false) {
-            setButton(true)
-            localStorage.setItem("buttonState", true)
-        } else {
-            setButton(false)
-            localStorage.setItem("buttonState", false)
-        }
+    function handleBookMark(event) {
 
+        console.log(event.target);
+        console.log(target);
+
+
+
+        //     if (button === false) {
+
+        //     } else {
+
+        //     }
+
+        // }
     }
-
 
 
     return (
@@ -103,4 +107,3 @@ export default function Swiper({ data }) {
         </>
     )
 }
-

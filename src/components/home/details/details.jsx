@@ -1,31 +1,27 @@
 import { IoIosArrowForward } from 'react-icons/io';
 import './details.scss'
-import { useEffect, useState } from 'react';
+import { /*useEffect,*/ useState } from 'react';
 import newsifyLogo from '../../../assets/newsifyLogo.svg'
 import Swiper from './swiper.jsx';
 import Fetch from '../../../fetch.jsx';
 
-export default function Details({ topic, index }) {
+export default function Details({ topic, index, setArchived, archived }) {
     const [thisFetch, setThisFecth] = useState(null)
 
-    useEffect(() => {
-        if (thisFetch !== null) {
-            console.log(thisFetch.response.docs)
-        }
-    }, [thisFetch])
-
-    function handleToggle(event) {
-        const element = event.target
-        const openheight = element.scrollHeight
-    }
+    // useEffect(() => {
+    //     if (thisFetch !== null) {
+    //         console.log(thisFetch.response.docs)
+    //     }
+    // }, [thisFetch])
 
     return (
         <>
-            {/* fetching this topic */}
+
+            {/* fetching the objects */}
             <Fetch setThisFecth={setThisFecth} topic={topic} />
 
             {/* displaying the details for this topic */}
-            <details className={topic} onToggle={handleToggle} key={index}>
+            <details className={topic} key={index}>
                 <summary>
                     <figure>
                         <img src={newsifyLogo} alt="newsify" />
@@ -38,7 +34,7 @@ export default function Details({ topic, index }) {
                     <ul>
                         {thisFetch && thisFetch.response.docs.map((data, index) => {
                             return (
-                                <Swiper key={index} data={data} />
+                                <Swiper key={index} data={data} setArchived={setArchived} topic={topic} archived={archived} />
                             )
                         })}
                     </ul>

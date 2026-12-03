@@ -9,14 +9,17 @@ import SettingParent from './components/settings/settingParent'
 import { useState } from 'react'
 
 
-function Home({ setPreference, preference }) {
+function Home({ setPreference, preference, setArchived, archived }) {
 
   return (
-    <ParentMain preference={preference} setPreference={setPreference} />
+    <ParentMain preference={preference} setPreference={setPreference} setArchived={setArchived} archived={archived} />
   )
 }
 
-function Archive({ setPreference, preference }) {
+function Archive(/*{ setPreference, preference, archived, setArchived }*/) {
+
+
+
   return (
     <>
 
@@ -24,7 +27,7 @@ function Archive({ setPreference, preference }) {
   )
 }
 
-function Populare({ setPreference, preference }) {
+function Populare(/*{ setPreference, preference }*/) {
   return (
     <>
 
@@ -40,7 +43,7 @@ function Settings({ setPreference, preference }) {
   )
 }
 
-function Layout({ setPreference, preference }) {
+function Layout(/*{ setPreference, preference }*/) {
   return (
     <>
       <Header />
@@ -55,19 +58,21 @@ function Layout({ setPreference, preference }) {
 function App() {
 
   const [preference, setPreference] = useState([
-    { topicName: "EUROPE", state: true },
-    { topicName: "HEALTH", state: true },
-    { topicName: "SPORT", state: true },
-    { topicName: "BUSINESS", state: true },
-    { topicName: "TRAVEL", state: true }
+    { topicName: "EUROPE", state: true, content: [] },
+    { topicName: "HEALTH", state: true, content: [] },
+    { topicName: "SPORT", state: true, content: [] },
+    { topicName: "BUSINESS", state: true, content: [] },
+    { topicName: "TRAVEL", state: true, content: [] }
   ])
+
+  const [archived, setArchived] = useState([])
 
   return (
     <>
       <Routes>
         <Route element={<Layout />}>
-          <Route path="/" element={<Home setPreference={setPreference} preference={preference} />}></Route>
-          <Route path="/archive" element={<Archive setPreference={setPreference} preference={preference} />}></Route>
+          <Route path="/" element={<Home setPreference={setPreference} preference={preference} setArchived={setArchived} archived={archived} />}></Route>
+          <Route path="/archive" element={<Archive archived={archived} setArchived={setArchived} />}></Route>
           <Route path="/popular" element={<Populare setPreference={setPreference} preference={preference} />}></Route>
           <Route path="/settings" element={<Settings setPreference={setPreference} preference={preference} />}></Route>
         </Route>

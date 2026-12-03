@@ -1,6 +1,6 @@
 import Details from './details/details'
 
-export default function ParentMain({ preference }) {
+export default function ParentMain({ preference, setArchived, archived }) {
 
     return (
         <>
@@ -8,7 +8,7 @@ export default function ParentMain({ preference }) {
                 {preference.map((preference, index) => {
                     if (preference.state == true) {
                         return (
-                            <Details topic={preference.topicName} index={index} key={index} />
+                            <Details topic={preference.topicName} index={index} key={index} setArchived={setArchived} archived={archived} />
                         )
                     } else {
                         return (
